@@ -18,7 +18,6 @@ const client = new Client({
 client.commands = new Collection();
 const spamTracker = new Map();
 const voiceTimeTracker = new Map();
-const voiceTimeTracker = new Map();
 
 const commandsPath = path.join(__dirname, 'commands');
 if (fs.existsSync(commandsPath)) {
